@@ -1,4 +1,4 @@
-a little better ✩◝(◍⌣̎◍)◜✩
+a little ✩◝(◍⌣̎◍)◜✩
 
 ### Proficiencies and Languages
 english:](barely)
